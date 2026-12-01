@@ -75,8 +75,8 @@
 
     input-processors =
             <&sensor_rotation_left>,
-            <&zip_x_scaler 1 15>, /* 横スクロールも有効（縦と同じ倍率） */
-            <&zip_y_scaler 1 15>,
+            <&zip_x_scaler 1 20>, /* 横スクロールも有効（縦と同じ倍率）。感度を下げるため 1/15 → 1/20 */
+            <&zip_y_scaler 1 20>,
             <&zip_xy_to_scroll_mapper>,
             <&zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>; /* 横スクロールは反転しない（実機で逆だったため X_INVERT を削除） */
 };
