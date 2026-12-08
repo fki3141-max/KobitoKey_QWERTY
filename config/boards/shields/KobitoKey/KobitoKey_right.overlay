@@ -35,7 +35,7 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&gpio0 2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        cpi = <1200>; /* カーソル速度。600 から 2 倍に（下の 1.2 倍スケーラーと合わせて実質 2.4 倍） */
+        cpi = <1200>; /* カーソル速度。600 から 2 倍に（1.2 倍スケーラーは廃止） */
         force-awake; /* ZMKが動作中はセンサーを休止させない（反応切れ対策） */
         
         evt-type = <INPUT_EV_REL>;
@@ -89,7 +89,6 @@
     input-processors =
         <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, /* 以前は右（子）側でかけていた上下反転 */
         <&sensor_rotation_right>,
-        <&zip_xy_scaler 6 5>, /* カーソル速度 1.2倍 */
         <&zip_temp_layer 3 3000>; /* オートマウスレイヤーの指定とトラボ操作及びマウスボタン押下後に滞留する時間 */
 };
 
