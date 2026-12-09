@@ -1,16 +1,16 @@
 /*
  * レイヤー4: CURSOR（NUMBER の 36 を長押ししている間だけ有効）
  *   基本は透過（▽）。
- *    7=↑  16=←  17=↓
+ *    7=↑  16=←  17=↓  18=→
  *   10=Ctrl  11=Shift  21=Shift  34=Ctrl
- *   12=Ctrl+C  13=Ctrl+V  14=Ctrl+Shift+V  18=Ctrl+.
+ *   12=Ctrl+C  13=Ctrl+V  14=Ctrl+Shift+V  28=Ctrl+.
  *    6=マクロ（Shift+←、Ctrl+. ×3、Shift+←）  8=マクロ（Shift+→、Ctrl+.、Shift+→）  ※ behaviors.dtsi
  *   コンボ: 13+16 → Ctrl+PageUp、13+18 → Ctrl+PageDown（combos.dtsi）
  */
 LAYER(layer4, "CURSOR",
 //  ── 左手 ─────────────────────────────────────────────────    ── 右手 ─────────────────────────────────────────
     &trans     &trans     &trans       &trans     &trans         &trans     &m_cur_l   &kp UP     &m_cur_r   &trans
-    &kp LCTRL  &kp LSHFT  &kp LC(C)    &kp LC(V)  &kp LC(LS(V))  &trans     &kp LEFT   &kp DOWN   &kp LC(DOT)  &trans
-    &trans     &kp LSHFT  &trans       &trans     &trans         &trans     &trans     &trans     &trans     &trans
+    &kp LCTRL  &kp LSHFT  &kp LC(C)    &kp LC(V)  &kp LC(LS(V))  &trans     &kp LEFT   &kp DOWN   &kp RIGHT  &trans
+    &trans     &kp LSHFT  &trans     &trans     &trans     &trans     &trans     &trans     &kp LC(DOT)  &trans
     &trans     &trans     &trans       &trans     &kp LCTRL      &trans     &trans     &trans     &trans     &trans
 )
