@@ -45,6 +45,24 @@
                      , <&macro_tap
                 &kp LS(MINUS) &kp X &kp L &kp O &kp O &kp K &kp U &kp P &kp LS(N8)>;
         };
+
+        /* CURSOR の 8：Shift+→、Ctrl+.、Shift+→ */
+        m_cur_r: m_cur_r {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <30>;
+            tap-ms = <30>;
+            bindings = <&macro_tap &kp LS(RIGHT) &kp LC(DOT) &kp LS(RIGHT)>;
+        };
+
+        /* CURSOR の 6：Shift+←、Ctrl+. を3回、Shift+← */
+        m_cur_l: m_cur_l {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <30>;
+            tap-ms = <30>;
+            bindings = <&macro_tap &kp LS(LEFT) &kp LC(DOT) &kp LC(DOT) &kp LC(DOT) &kp LS(LEFT)>;
+        };
     };
 };
 
