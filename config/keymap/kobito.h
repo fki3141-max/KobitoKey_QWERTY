@@ -79,6 +79,7 @@
 #define FUNC  2
 #define MOUSE 3
 #define CURSOR 4
+#define SLOW  5
 
 /*
  * ■ LAYER(ノード名, "表示名", バインディング...)
