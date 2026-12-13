@@ -90,6 +90,13 @@
         <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, /* 以前は右（子）側でかけていた上下反転 */
         <&sensor_rotation_right>,
         <&zip_temp_layer 3 3000>; /* オートマウスレイヤーの指定とトラボ操作及びマウスボタン押下後に滞留する時間 */
+
+    /* SLOW レイヤー（MOUSE の 17 を押している間）は移動量を 1/2（CPI 600 相当）。その後に上の処理も通す */
+    slow {
+        layers = <5>;
+        process-next;
+        input-processors = <&zip_xy_scaler 1 2>;
+    };
 };
 
 &zip_temp_layer {
@@ -98,6 +105,7 @@
         12   /* 右クリックコンボ（12+13） */
         13   /* 左クリック */
         16   /* Ctrl+PageUp（前のタブ） */
+        17   /* 低速（SLOW レイヤー） */
         18   /* Ctrl+PageDown（次のタブ） */
         34   /* Ctrl */
     >;
