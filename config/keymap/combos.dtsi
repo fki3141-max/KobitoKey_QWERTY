@@ -13,7 +13,7 @@
 COMBO_L( eisu,  LM3 LM4,     &kp LANG2, BASE NUM FUNC )   // D+F → 英数（MOUSE以外）
 COMBO( kana,    RM2 RM3,     &kp GRAVE )   // J+K → 半角/全角（JIS の 半角/全角 キー）
 COMBO( esc,     LT1 LT2,     &ht LS(ESC) ESC )   // Q+W → Esc（長押しで Shift+Esc）
-COMBO_L( tab,   LM1 LM2,     &kp TAB, BASE NUM FUNC MOUSE )   // A+S → Tab（CURSOR では無効：10=Ctrl と 11=Shift を同時に使うため）
+COMBO_L( tab,   LM1 LM2,     &kp TAB, BASE NUM FUNC MOUSE SLOW )   // A+S → Tab（CURSOR では無効：10=Ctrl と 11=Shift を同時に使うため）
 COMBO( del,     LH5 RH1,     &kp DEL   )   // 左親指端+BS → Del
 COMBO( at,      LM1 LH4,     &kp LBKT  )   // A+Space → @（JIS）
 COMBO( bslh,    RT1 LH4,     &kp INT1  )   // Y+Space → \（JIS ろキー）
@@ -24,7 +24,7 @@ COMBO( tabnext, LM5 LH4,     &kp LC(PG_DN) )   // G+Space（位置14+33）→ Ct
 COMBO( altesc,  LM2 LM3,     &ht LA(LS(ESC)) LA(ESC) )   // S+D（位置11+12）→ Alt+Esc（長押しで Alt+Shift+Esc）
 
 // マウスレイヤーのみ
-COMBO_L( rclick2, LM3 LM4,   &mkp MB2,  MOUSE )   // 12+13（D+F の位置）→ 右クリック
+COMBO_L( rclick2, LM3 LM4,   &mkp MB2,  MOUSE SLOW )   // 12+13（D+F の位置）→ 右クリック
 
 // CURSOR レイヤーのみ
 COMBO_L( cprev, LM4 RM2,     &kp LC(PG_UP), CURSOR )   // 13+16 → Ctrl+PageUp（前のタブ）
