@@ -13,8 +13,9 @@
 COMBO_L( eisu,  LM3 LM4,     &kp LANG2, BASE NUM FUNC )   // D+F → 英数（MOUSE以外）
 COMBO( kana,    RM2 RM3,     &kp GRAVE )   // J+K → 半角/全角（JIS の 半角/全角 キー）
 COMBO( esc,     LT1 LT2,     &ht LS(ESC) ESC )   // Q+W → Esc（長押しで Shift+Esc）
-COMBO_L( tab,   LM1 LM2,     &kp TAB, BASE NUM FUNC MOUSE SLOW )   // A+S → Tab（CURSOR では無効：10=Ctrl と 11=Shift を同時に使うため）
+COMBO_L( tab,   LM1 LM2,     &kp TAB, BASE FUNC MOUSE SLOW )   // A+S → Tab（NUMBER・CURSOR では無効：10=Ctrl と 11 を続けて使うため）
 COMBO( del,     LH5 RH1,     &kp DEL   )   // 左親指端+BS → Del
+COMBO( del2,    RH1 RH2,     &kp DEL   )   // BS+Enter（位置35+36）→ Del
 COMBO( at,      LM1 LH4,     &kp LBKT  )   // A+Space → @（JIS）
 COMBO( bslh,    RT1 LH4,     &kp INT1  )   // Y+Space → \（JIS ろキー）
 COMBO( dllr,    LM2 LH4,     &kp LS(N4))   // S+Space → $（JIS）
