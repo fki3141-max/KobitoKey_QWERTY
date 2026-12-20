@@ -4,6 +4,9 @@
  *   &ht  = 短押し優先。170ms 以上押し続けたときだけ長押し側が出る
  *   &htl = 同上で 250ms。直前のキーから 150ms 以内なら必ず短押し（記号キー用）
  *    9: 短押しで p、長押しで ^（JIS の ^ は EQUAL）
+ *    5: 短押しで y、長押しで \（JIS の \ は INT1）
+ *   10: 短押しで a、長押しで @（JIS の @ は LBKT）
+ *   11: 短押しで s、長押しで $
  *   19: 短押しで -、長押しで ;
  *   29: 短押しで /、長押しで Alt（: は 28+29 のコンボ）。長押し判定は &ht の 170ms
  *   右手の文字キーは長押しで、NUMBER の同じ位置の数字の Shift 側（JIS）が出る（&htl）
@@ -11,8 +14,8 @@
  */
 LAYER(default_layer, "default",
 //  ── 左手 ─────────────────────────────────────────    ── 右手 ─────────────────────────────────────────
-    &kp Q      &kp W     &kp E     &kp R          &kp T          &kp Y     &htl LS(N7) U   &htl LS(N8) I  &htl LS(N9) O  &htl EQUAL P
-    &kp A      &kp S     &kp D     &kp F          &kp G          &kp H     &htl LS(N4) J   &htl LS(N5) K  &htl LS(N6) L  &htl SEMI MINUS
+    &kp Q      &kp W     &kp E     &kp R          &kp T          &htl INT1 Y  &htl LS(N7) U   &htl LS(N8) I  &htl LS(N9) O  &htl EQUAL P
+    &htl LBKT A  &htl LS(N4) S  &kp D     &kp F          &kp G          &kp H     &htl LS(N4) J   &htl LS(N5) K  &htl LS(N6) L  &htl SEMI MINUS
     &kp Z      &kp X     &kp C     &kp V          &kp B          &kp N     &htl LS(N1) M   &htl LS(N2) COMMA  &htl LS(N3) DOT  &ht LALT SLASH
     &kp LCTRL  &kp LALT  &kp LCMD  &lt NUM SPACE  &kp LCTRL      &kp BSPC  &lt FUNC ENTER  &mt RSHFT INT4  &kp RSHFT  &mt LALT SLASH
 )
