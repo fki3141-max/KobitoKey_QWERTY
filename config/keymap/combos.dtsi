@@ -16,12 +16,7 @@ COMBO( esc,     LT1 LT2,     &ht LS(ESC) ESC )   // Q+W → Esc（長押しで S
 COMBO_L( tab,   LM1 LM2,     &kp TAB, BASE FUNC MOUSE SLOW )   // A+S → Tab（NUMBER・CURSOR では無効：10=Ctrl と 11 を続けて使うため）
 COMBO( del,     LH5 RH1,     &kp DEL   )   // 左親指端+BS → Del
 COMBO( del2,    RH1 RH2,     &kp DEL   )   // BS+Enter（位置35+36）→ Del
-COMBO( at,      LM1 LH4,     &kp LBKT  )   // A+Space → @（JIS）
-COMBO( bslh,    RT1 LH4,     &kp INT1  )   // Y+Space → \（JIS ろキー）
-COMBO( dllr,    LM2 LH4,     &kp LS(N4))   // S+Space → $（JIS）
 COMBO( colon,   RB4 RB5,     &kp APOS  )   // .+/（位置28+29）→ :（JIS）
-COMBO( tabprev, LT5 LH4,     &kp LC(PG_UP) )   // T+Space（位置4+33）→ Ctrl+PageUp（前のタブ）
-COMBO( tabnext, LM5 LH4,     &kp LC(PG_DN) )   // G+Space（位置14+33）→ Ctrl+PageDown（次のタブ）
 COMBO( altesc,  LM2 LM3,     &ht LA(LS(ESC)) LA(ESC) )   // S+D（位置11+12）→ Alt+Esc（長押しで Alt+Shift+Esc）
 
 // マウスレイヤーのみ
